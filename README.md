@@ -45,4 +45,4 @@ I preferred using behave instead of pytest. Behave enabled me to use less number
 In all tasks I put some hard coded time.sleep() waits to make all steps visible during testing.
 I also disabled logging as much as possible in environment.py to make the behave output more readable.
 In Task 2 I was able to count all the nested siblings by means of refining classes in terms of their naming structure.
-In Task 3 I was able to check the value in Amet column by using Scenario Outline style instead of Scenario
+In Task 3 I was able to check the value in Amet column by using Scenario Outline style instead of Scenario.
